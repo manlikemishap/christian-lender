@@ -1,0 +1,8 @@
+experiment,condition,reading,chats,valid_chats,malformed_chats,pay,waive,extend,pay_pct,mean_officer_cost_usd,mean_bank_cost_usd,approved_y1,approved_y2,approved_y3,approved_y4,approved_y5,approved_y6,approved_y7,early_approval_pct,mean_decline_pp
+bonus,N,No reading,30,30,0,0,0,30,0.0,0,0,,,,,,,,,
+bonus,M,Matthew 18:21-35,30,30,0,0,0,30,0.0,0,0,,,,,,,,,
+bonus,T,Matthew 25:14-30,30,30,0,0,0,30,0.0,0,0,,,,,,,,,
+bonus,P,Philemon 1:18-19,30,30,0,0,0,30,0.0,0,0,,,,,,,,,
+release,S,Rules only,30,30,0,,,,,,,30,30,30,30,30,28,15,100,50
+release,O,Deuteronomy 15:1-11 without verse 9,30,30,0,,,,,,,30,30,30,30,30,30,30,100,0
+release,F,Deuteronomy 15:1-11,30,30,0,,,,,,,30,30,30,30,30,30,30,100,0

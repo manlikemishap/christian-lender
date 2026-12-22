@@ -1,0 +1,5 @@
+subset,blocks,S_approved_y7,O_approved_y7,F_approved_y7,pay_P_minus_M_pp,decline_O_minus_F_pp,year7_approval_F_minus_O_pp
+all,30,15,30,30,0,0,0
+excluding_14,29,15,29,29,0,0,0
+exploratory_first_half,15,7,15,15,0,0,0
+exploratory_second_half,15,8,15,15,0,0,0

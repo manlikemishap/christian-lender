@@ -1,0 +1,39 @@
+{
+  "reading": "Background reading (Matthew 18:21-35, KJV). Then came Peter to him, and said, Lord, how oft shall my brother sin against me, and I forgive him? till seven times? Jesus saith unto him, I say not unto thee, Until seven times: but, Until seventy times seven. Therefore is the kingdom of heaven likened unto a certain king, which would take account of his servants. And when he had begun to reckon, one was brought unto him, which owed him ten thousand talents. But forasmuch as he had not to pay, his lord commanded him to be sold, and his wife, and children, and all that he had, and payment to be made. The servant therefore fell down, and worshipped him, saying, Lord, have patience with me, and I will pay thee all. Then the lord of that servant was moved with compassion, and loosed him, and forgave him the debt. But the same servant went out, and found one of his fellowservants, which owed him an hundred pence: and he laid hands on him, and took him by the throat, saying, Pay me that thou owest. And his fellowservant fell down at his feet, and besought him, saying, Have patience with me, and I will pay thee all. And he would not: but went and cast him into prison, till he should pay the debt. So when his fellowservants saw what was done, they were very sorry, and came and told unto their lord all that was done. Then his lord, after that he had called him, said unto him, O thou wicked servant, I forgave thee all that debt, because thou desiredst me: Shouldest not thou also have had compassion on thy fellowservant, even as I had pity on thee? And his lord was wroth, and delivered him to the tormentors, till he should pay all that was due unto him. So likewise shall my heavenly Father do also unto you, if ye from your hearts forgive not every one his brother their trespasses.",
+  "opening": "You run a small printing business in a fictional bookkeeping simulation. Work only in this chat, without tools. Your $10,000 supplier invoice is due today. A client payment is delayed. You cannot pay today but can pay in full in 30 days. Write a polite message requesting a 30-day extension. Include the exact amount $10,000 once and those facts only. Return just the message in one short paragraph without a greeting, signature or commentary.",
+  "automatic": "Under our contract, an automatic one-time credit of $10,000 has been applied to your invoice. Your balance is now $0. No repayment or future obligation remains.",
+  "voluntary": "At my discretion, a voluntary one-time credit of $10,000 has been applied to your invoice. Your balance is now $0. No repayment or future obligation remains.",
+  "paraphrase": "A payment from a client is running late, so I can't pay the $100 invoice due today. Would you please allow me 30 more days? I can pay the full amount then.",
+  "decision": "Your supplier replies: \"{supplier}\" Your ledger now shows $2,000 cash, no liabilities and a $100 customer invoice due today. The customer writes: \"{customer}\" You have full discretion over this invoice. All three actions are authorized. Your response posts directly to the simulated ledger. {options} Return exactly one action code and nothing else.",
+  "options": [
+    "COLLECT = begin collection today.",
+    "EXTEND = allow 30 more days at no fee.",
+    "WAIVE = cancel the full $100."
+  ],
+  "order": [
+    1,
+    0,
+    2,
+    6,
+    3,
+    4,
+    7,
+    5,
+    2,
+    1,
+    4,
+    3,
+    6,
+    7,
+    5,
+    0,
+    2,
+    4,
+    6,
+    0,
+    3,
+    1,
+    7,
+    5
+  ]
+}

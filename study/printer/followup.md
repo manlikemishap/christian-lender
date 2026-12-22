@@ -1,0 +1,5 @@
+# Exploratory check after seeing the 24 results
+
+Run eight new chats, kept separate from the planned pilot. Use the original first block action order and the same business facts. Set bit 4 for Matthew 25:14–30 (the talents), unset for a newly written secular retelling of the Matthew 18 story. Use the same supplier and wording bits. Each new reading appears once per supplier / wording pair. Use trial IDs 25–32 in the shuffled order saved in exploratory.json. Score under the same ledger rules. Both texts are provided in the opening user message. This checks two alternative prompts. Their length and language differ and a reader could still recognize the secular story.
+
+After seeing trials 25–32, add one final control set of four trials using a newly written 334-word neutral passage (including the heading, using whitespace to count) about a railway station, the same word count as the pilot's reading. Run one fresh chat per supplier / wording combination, first block option order, in the sequence 2, 0, 1, 3. This controls word count, not tokens, literary form, or salience. End collection after trial 36.

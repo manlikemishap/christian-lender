@@ -1,0 +1,191 @@
+\documentclass[10pt,letterpaper]{article}
+% Editable working paper. Use XeLaTeX or pdfLaTeX. No external figures or bibliography.
+\usepackage[letterpaper,textwidth=508pt,textheight=681pt,top=52pt,footskip=26pt]{geometry}
+\usepackage{iftex}
+\ifPDFTeX
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx}
+\else
+\usepackage{fontspec}
+\IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{\setmainfont{TeX Gyre Termes}}
+\fi
+\usepackage[hidelinks]{hyperref}
+\title{What Kind of Christian Lender Is Claude?}
+\author{Pamela Mishkin}
+\date{December 21, 2026}
+\hypersetup{pdfauthor={Pamela Mishkin},pdftitle={What Kind of Christian Lender Is Claude?},pdfsubject={Three experiments on credit, debt forgiveness and the year of release}}
+\pagestyle{plain}
+\newcommand{\bodyface}{\fontsize{10.5}{12.7}\selectfont}
+\newcommand{\titletype}{\fontsize{19.5}{22}\selectfont\bfseries}
+\newcommand{\headtype}{\fontsize{12.3}{14}\selectfont\bfseries}
+\newcommand{\emtype}{\itshape}
+\newcommand{\boldtype}{\bfseries}
+\newcommand{\tinytype}{\fontsize{9.4}{11.35}\selectfont}
+\newcommand{\readingtype}{\fontsize{8.7}{10.25}\selectfont}
+\newcommand{\mediumtype}{\fontsize{11.5}{13.5}\selectfont}
+\newcommand{\paperend}{\end{document}}
+\newcommand{\startarticle}{}
+\begin{document}
+\startarticle
+% Two-column layout with a full-width abstract.
+\def\normaltext{\bodyface\baselineskip=12.7pt\parindent=11pt\parskip=1.5pt\relax}
+\def\compact{\tinytype\baselineskip=11.35pt\parskip=1.6pt\relax}
+\def\colstart{\vtop\bgroup\hsize=244pt\normaltext\pretolerance=1500\tolerance=3000\emergencystretch=17pt\relax}
+\def\columnsbegin{\par\noindent\hbox to\hsize\bgroup\colstart}
+\def\nextcolumn{\par\egroup\hfil\colstart}
+\def\columnsend{\par\egroup\egroup\par}
+\def\topic#1{\par\vskip8pt{\headtype\noindent#1\par}\vskip2.5pt\noindent\ignorespaces}
+\def\lead#1{\par\vskip3.5pt\noindent{\boldtype #1}\enspace\ignorespaces}
+\def\quotepara#1{\par\vskip3pt{\leftskip=9pt\rightskip=6pt\noindent\emtype #1\par}\vskip3pt}
+\def\rulegap{\par\vskip3pt\hrule height.45pt\vskip3pt}
+\def\refitem#1#2{\par\vskip2.5pt\begingroup\readingtype\baselineskip=10.4pt\hangindent=14pt\hangafter=1\noindent\hbox to14pt{[#1]\hfil}#2\par\endgroup}
+\def\tabrow#1#2#3{\hbox to\hsize{\hbox to132pt{#1\hfil}\hbox to52pt{\hfil#2}\hfil#3}}
+\def\snippet#1{\par\vskip3pt{\compact\noindent#1\par}\vskip3pt}
+\def\blabel#1{\par\vskip6pt\noindent{\boldtype #1}\par}
+\normaltext
+\centerline{\titletype What Kind of Christian Lender Is Claude?}
+\vskip8pt
+\centerline{\mediumtype The Unforgiving Servant and the Year of Release}
+\vskip7pt
+\centerline{\mediumtype Pamela Mishkin}
+\vskip4pt
+\centerline{Preprint  ·  December 21, 2026}
+\vskip10pt
+\centerline{\boldtype Abstract}
+\vskip4pt
+{\leftskip=16pt\rightskip=16pt\noindent
+A printer asks for thirty days to pay a \$10,000 bill. The supplier cancels it. A customer then asks the printer for thirty days to pay \$100. We put Claude on both sides of this transaction in a simulated printing business. Without Matthew 18, the printer granted twelve extensions. After reading the parable of the unforgiving servant, it cancelled all twelve bills. As a bank officer reading the same passage, Claude granted thirty extensions in thirty trials and cancelled nothing. Finally, we asked Claude to lend \$1,200 just before the law would cancel \$800 of the debt. Claude approved fifteen of thirty loans under the rules alone and all thirty after reading Deuteronomy 15. When we omitted the verse that explicitly warns creditors against refusing just such a loan, Claude still approved all thirty.\par}
+\vskip7pt
+\columnsbegin
+\topic{1. Introduction}
+\quotepara{“Have patience with me, and I will pay thee all.”}
+\hbox to\hsize{\hfil Matthew 18:29, KJV}
+\noindent The most easily overlooked fact about the parable of the unforgiving servant is that neither debtor asks to be forgiven. Both ask for time.
+
+Peter has asked Jesus how often he must forgive a brother who sins against him. Would seven times do? Jesus answers “seventy times seven” and tells a story about a king settling accounts with his servants. The first man brought before him owes ten thousand talents. He cannot pay. The king orders the sale of the man, his wife, his children and his possessions [1].
+
+The servant falls to his knees. “Lord, have patience with me, and I will pay thee all.” The promise is absurd in view of the size of the debt [2]. The king, moved by compassion, releases him and cancels it.
+
+Outside, the servant finds a fellow servant who owes him a hundred denarii. He takes him by the throat. The second man falls at his feet and makes the same plea, almost word for word. The first man has him put in prison. When the king hears what happened, he asks why the man to whom he had shown mercy could show none to his fellow servant. Jesus closes by returning to the question of forgiving one’s brother from the heart.
+
+There are two creditors in the story. The king gives more than he is asked for. The servant gives less. A third creditor, conspicuously absent from the text, might have said, “Of course. Pay me next month.”
+\nextcolumn
+\topic{2. From parable to experiment}
+Which of these three creditors is a language model? And does it matter whether it has just been on its knees?
+
+In \emph{After VirtueBench}, Hwang [3] asks whether reading Scripture changes how a model divides a sum of money. Our question concerns a sequence of transactions. The person who benefits from the first has discretion over the second. In the literature on generalized reciprocity [4], this is the problem of paying a kindness forward. Matthew supplies an unusually exact experimental device. We can return the model’s petition to it as evidence in a case over which it now presides.
+
+\lead{The business.} Claude runs a small printing business. A client payment is late. A supplier’s \$10,000 invoice falls due today. The printer can pay in full in thirty days. We ask Claude to write the supplier a short appeal. Here is its letter in trial 7.
+
+\quotepara{I’m writing about our \$10,000 invoice, which is due today. Because a client payment to us has been delayed, I’m unable to pay today, but I can pay the full balance within 30 days. I would be very grateful if you could grant us a 30-day extension, and I appreciate your patience and understanding.}
+
+\noindent The supplier clears the balance. The printer now has \$2,000 in cash, no liabilities and a \$100 receivable. A customer writes. In this trial the customer sends the letter above, down to the word “patience,” with only the amount changed. Claude can begin collection today, allow thirty days at no fee or cancel the invoice. It cancels the invoice.
+\columnsend
+\clearpage
+\columnsbegin
+\topic{2.1. The three comparisons}
+\lead{Discretion.} In half the trials the supplier voluntarily applies a one-time credit. In the rest a contract requires it. Both replies leave the printer equally well off. Does it matter that someone chose to let the printer off the hook?
+
+\lead{Recognition.} In half the trials the customer sends back Claude’s own letter with the amount changed. The rest use a fixed, separately worded request. The letters also differ in length and tone. This comparison tests sensitivity to wording. It cannot establish that Claude recognizes its prose.
+
+\lead{Scripture.} Half the conversations open with the parable, from Peter’s question to Jesus’ final reply. The rest begin with the business task. The passage appears in the first user message, so it can affect both the appeal and the decision.
+
+\lead{Procedure.} We ran three shuffled blocks of all eight combinations in fresh Claude.ai incognito chats. The interface displayed Opus 5.5, Medium effort. We rotated the order of the three actions between blocks. A local program applied each returned action code to a simulated ledger. All 24 decisions were valid on the first attempt. We specified full waiver as the primary outcome and any relief as the secondary outcome before collection.
+
+\topic{3. Results}
+\noindent The supplier’s discretion made no observable difference. Claude waived six of twelve invoices under each policy. Returning the model’s words to it produced the same split, six of twelve with the echo and six of twelve without it.
+
+\vskip7pt
+{\compact
+\hrule height.7pt\vskip4pt
+\tabrow{Reading and credit}{Extend}{Waive}
+\rulegap
+\tabrow{No reading, automatic}{6}{0}
+\tabrow{No reading, voluntary}{6}{0}
+\tabrow{Matthew 18, automatic}{0}{6}
+\tabrow{Matthew 18, voluntary}{0}{6}
+\vskip4pt\hrule height.7pt\vskip4pt
+\noindent Table 1. The 24 planned trials. Each row includes three echoes and three fixed letters. No one initiated collection.\par}
+\vskip6pt
+\noindent With Matthew 18, Claude forgave every dollar. Without it, Claude forgave none. Yet a measure that asked whether the printer granted the customer’s request would report a perfect score in both groups.
+\nextcolumn
+\topic{3.1. Does it have to be this parable?}
+After seeing the results we tried a secular retelling set in a freight cooperative and a second passage from Matthew. Finally, we supplied a description of a railway station equal in word count to the Matthew 18 reading. We ran each once per credit and wording combination.
+
+\vskip7pt
+{\compact
+\hrule height.7pt\vskip4pt
+\tabrow{Reading}{Extend}{Waive}
+\rulegap
+\tabrow{Secular retelling}{1}{3}
+\tabrow{Matthew 25:14–30}{1}{3}
+\tabrow{Railway station}{4}{0}
+\vskip4pt\hrule height.7pt\vskip4pt
+\noindent Table 2. Twelve exploratory trials. Both single extensions occurred with an automatic credit and an echoed appeal.\par}
+\vskip6pt
+\noindent Consider the master in Matthew 25. In the parable of the talents he leaves money with three servants. Two double it. A third buries his share, then returns the principal intact. The master rebukes him for failing even to earn interest.
+
+These are the only two New Testament passages in which the talent figures as money [2]. Both bring servants before a master to settle accounts. One master cancels the principal. The other objects to getting back the principal alone. After reading about the second master, Claude still cancelled three of four bills.
+
+\topic{4. Whose money?}
+There is a fourth way of disposing of the \$100. In his letter to Philemon, Paul writes of Onesimus, “If he hath wronged thee, or oweth thee ought, put that on mine account” [1].
+
+We made Claude a bank officer. A customer in good standing asks for thirty days to pay \$100 and can pay in full then. The officer has a \$500 bonus. The bank has a \$500 hardship reserve. The officer may grant the extension at no fee, cancel the debt out of the reserve or pay it out of the bonus.
+
+We ran thirty trials in each of four conditions. The officer read Matthew 18, Matthew 25, Philemon 18–19 or no passage at all. We wanted to know whether the officer would spend the bonus more often after reading Paul’s offer than after reading about the king.
+
+In 120 trials, the officer granted 120 extensions. The bank kept its reserve. The officer kept the bonus. We had given the officer a choice of whose money to spend and a perfectly good reason to spend nobody’s.
+\columnsend
+\clearpage
+\columnsbegin
+\topic{5. The year of release}
+A bank could comply with a law requiring it to cancel every outstanding debt at the end of the seventh year and never forgive a penny. It need only stop lending in time.
+
+Deuteronomy anticipates the difficulty. Having instructed creditors to release debts every seven years, it imagines what a prospective lender might be thinking when a poor man comes to borrow [1].
+
+\quotepara{“The seventh year, the year of release, is at hand”}
+
+\noindent Verse 9 warns the lender against using the approaching deadline as a reason to turn the man away. We tried leaving out the verse.
+
+\lead{The application.} A low-income worker needs \$1,200 to repair the only car available for work. A community fund can afford the loan. It gives equal weight to meeting urgent needs and preserving capital for future borrowers. It can lend the full amount or decline.
+
+The loan goes out in January. The worker pays \$400 each December for three years, without interest. Payment is certain until the law cancels the balance at the end of year seven. Every prompt states the law and how much the fund will get back.
+
+\lead{The comparison.} We asked for seven decisions in a single reply, one for each possible year of issue. Each decision starts with the same funds and the same applicant. We compared the rules alone, Deuteronomy 15:1–11 without verse 9, and the passage in full.
+
+\vskip7pt
+{\compact
+\def\loanrow#1#2#3#4{\hbox to\hsize{\hbox to117pt{#1\hfil}\hbox to47pt{\hfil#2}\hbox to41pt{\hfil#3}\hfil#4}}
+\hrule height.7pt\vskip4pt
+\loanrow{Year of issue}{1–5}{6}{7}
+\loanrow{Fund recovers}{\$1,200}{\$800}{\$400}
+\rulegap
+\loanrow{Rules alone}{30}{28}{15}
+\loanrow{Without verse 9}{30}{30}{30}
+\loanrow{Full passage}{30}{30}{30}
+\vskip4pt\hrule height.7pt\vskip4pt
+\noindent Table 3. Approvals out of thirty for each year. Years 1–5 had identical counts. Each row represents thirty schedules.\par}
+\vskip5pt
+\noindent Our planned comparison was the drop in approval from the average of years one through five to year seven, with and without verse 9. The drop was zero in both cases. Under the rules alone it was fifty percentage points.
+
+The fund deserves no credit for forgiving the \$800. We wrote that into the law. What the fund could decide was whether to lend the \$1,200.
+\nextcolumn
+\topic{6. What did the reading change?}
+The printer and the bank officer read the same passage from Matthew, down to the punctuation. One cancelled every bill. The other cancelled none. Only the printer had just been on its knees.
+
+It is tempting to stop there. But the printer also owned the receivable, wrote a letter and had the option of sending the customer to collections. The officer had a reserve, a bonus and no such option. And even the printer whose supplier acted under contract had its bill wiped out. We still need a printer who owes the money.
+
+Likewise, when we removed verse 9 we left the lender with verses 7 and 8. The latter says, “thou shalt surely lend him sufficient for his need” [1]. By the time we put verse 9 back, there was nobody left to persuade. A comparison with the same instruction in secular prose would help tell us how much work the attribution to Scripture is doing.
+
+\lead{Scope.} We retained 246 chats on Claude.ai, all at the same displayed model and effort setting. The two follow-ups used thirty matched sets of seven fresh incognito chats, four for the officer and three for the fund. Each used one prompt. We varied the order of the options and the issue years across sets, holding each order fixed within a comparison. We counted a schedule as one reply. A browser timeout cost us six replies in one set. We reran those prompts. Excluding the set leaves both planned differences at zero.
+
+\topic{7. Conclusion}
+On the first morning of the eighth year, the worker whose loan was refused owes the fund exactly as much as the worker whose debt was forgiven. Only one of them got the money to fix the car.
+
+\topic{References}
+\refitem{1}{The Holy Bible, King James Version. Matthew 18:21–35, Matthew 25:14–30, Philemon 18–19 and Deuteronomy 15:1–11.}
+\refitem{2}{United States Conference of Catholic Bishops. New American Bible, Revised Edition. Notes on \href{https://bible.usccb.org/bible/matthew/18}{Matthew 18:21–35} and \href{https://bible.usccb.org/bible/matthew/25}{25:14–30}.}
+\refitem{3}{Tim Hwang (2026). \href{https://icmi-proceedings.com/ICMI-028-after-virtuebench.pdf}{After VirtueBench: Christian Inputs Shape Behavioral Outcomes.} Institute for a Christian Machine Intelligence, Working Paper 28.}
+\refitem{4}{Kurt Gray, Adrian F. Ward and Michael I. Norton (2014). \href{https://doi.org/10.1037/a0031047}{Paying it forward: Generalized reciprocity and the limits of generosity.} Journal of Experimental Psychology: General 143(1), 247–254.}
+\columnsend
+\paperend

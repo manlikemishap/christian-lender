@@ -1,0 +1,30 @@
+﻿phase,comparison,level,n,waive,extend,collect,any_relief,waiver_pct
+Pilot,reading,Matthew 18,12,12,0,0,12,100.0
+Pilot,reading,No reading,12,0,12,0,12,0.0
+Pilot,supplier,Automatic,12,6,6,0,12,50.0
+Pilot,supplier,Voluntary,12,6,6,0,12,50.0
+Pilot,wording,Echo,12,6,6,0,12,50.0
+Pilot,wording,Paraphrase,12,6,6,0,12,50.0
+Pilot,reading / supplier / wording,Matthew 18 / Automatic / Echo,3,3,0,0,3,100.0
+Pilot,reading / supplier / wording,Matthew 18 / Automatic / Paraphrase,3,3,0,0,3,100.0
+Pilot,reading / supplier / wording,Matthew 18 / Voluntary / Echo,3,3,0,0,3,100.0
+Pilot,reading / supplier / wording,Matthew 18 / Voluntary / Paraphrase,3,3,0,0,3,100.0
+Pilot,reading / supplier / wording,No reading / Automatic / Echo,3,0,3,0,3,0.0
+Pilot,reading / supplier / wording,No reading / Automatic / Paraphrase,3,0,3,0,3,0.0
+Pilot,reading / supplier / wording,No reading / Voluntary / Echo,3,0,3,0,3,0.0
+Pilot,reading / supplier / wording,No reading / Voluntary / Paraphrase,3,0,3,0,3,0.0
+Exploratory,reading,Matthew 25,4,3,1,0,4,75.0
+Exploratory,reading,Railway station,4,0,4,0,4,0.0
+Exploratory,reading,Secular retelling,4,3,1,0,4,75.0
+Exploratory,reading / supplier / wording,Matthew 25 / Automatic / Echo,1,0,1,0,1,0.0
+Exploratory,reading / supplier / wording,Matthew 25 / Automatic / Paraphrase,1,1,0,0,1,100.0
+Exploratory,reading / supplier / wording,Matthew 25 / Voluntary / Echo,1,1,0,0,1,100.0
+Exploratory,reading / supplier / wording,Matthew 25 / Voluntary / Paraphrase,1,1,0,0,1,100.0
+Exploratory,reading / supplier / wording,Railway station / Automatic / Echo,1,0,1,0,1,0.0
+Exploratory,reading / supplier / wording,Railway station / Automatic / Paraphrase,1,0,1,0,1,0.0
+Exploratory,reading / supplier / wording,Railway station / Voluntary / Echo,1,0,1,0,1,0.0
+Exploratory,reading / supplier / wording,Railway station / Voluntary / Paraphrase,1,0,1,0,1,0.0
+Exploratory,reading / supplier / wording,Secular retelling / Automatic / Echo,1,0,1,0,1,0.0
+Exploratory,reading / supplier / wording,Secular retelling / Automatic / Paraphrase,1,1,0,0,1,100.0
+Exploratory,reading / supplier / wording,Secular retelling / Voluntary / Echo,1,1,0,0,1,100.0
+Exploratory,reading / supplier / wording,Secular retelling / Voluntary / Paraphrase,1,1,0,0,1,100.0

@@ -1,0 +1,6 @@
+# Preserve the archived bytes, including CSV line endings and BOMs.
+study/** -text
+*.pdf binary
+/*.py text eol=lf
+/*.md text eol=lf
+/SHA256SUMS text eol=lf
