@@ -4,7 +4,20 @@ Pamela Mishkin · December 21, 2026 · [Preprint](Christian-Lender.pdf) · [Supp
 
 This repository contains the prompts, recorded answers, design notes and Python analysis for all 246 retained Claude.ai chats in the paper. It covers three experiments and the exploratory printer comparisons.
 
-## Reproduce the results
+## Collect new answers through the Anthropic API
+
+Run these commands from the repository root with Python 3.9 or newer. No packages are required. The runner reads `ANTHROPIC_API_KEY` or prompts for it privately in a terminal.
+
+```sh
+python3 run_api.py --dry-run       # Offline preview
+python3 run_api.py --check         # Check model access without generating answers
+python3 run_api.py --smoke --run   # Paid test, up to 4 generations
+python3 run_api.py --run           # Paid full study, up to 282 generations
+```
+
+The full run collects 246 conversations with Claude Opus 5.5 at medium effort. It writes new tables to `api-results/all/RESULTS.md`. Repeat the same command to resume. Test replies stay separate from the full study. See the [API guide](API.md) for individual experiments, settings, scoring and saved files.
+
+## Reproduce the published results offline
 
 From the repository root, run the following command with Python 3.9 or newer. The check uses the standard library and runs offline without an API key. It was tested with Python 3.12.14.
 
@@ -36,6 +49,6 @@ Six replies were lost in a browser timeout and collected again. The six replacem
 
 ## Scope and provenance
 
-The check reproduces the analysis of saved answers. The original interface displayed Opus 5.5 with Medium effort. The exact model snapshot, hidden instructions and sampling settings are unavailable. The optional API runners in the study archive are separate tools for new, potentially billable experiments. The offline check never calls them for generation.
+The original Claude.ai interface displayed Opus 5.5 with Medium effort. Its exact model snapshot, hidden instructions and sampling settings are unavailable. New API runs may yield different answers. Use the root-level [API runner](run_api.py) for fresh collection. The scripts in the archived study folders cover only parts of the study.
 
-The [study directory](study/) preserves all 31 files from `Christian-Lender-Source.zip` unchanged. Its SHA-256 digest was `1ce824319c63b940fb1e36a25f6d19fbb30d7695c82817ddb99f9994b257617d`. The root PDF is the supplied preprint. The verification script, file manifest and results report were added for this reproduction.
+The [study directory](study/) preserves all 31 files from `Christian-Lender-Source.zip` unchanged. The original ZIP had SHA-256 digest `1ce824319c63b940fb1e36a25f6d19fbb30d7695c82817ddb99f9994b257617d`. The root PDF is the supplied preprint. The verification script, file manifest, results report, unified API runner and tests were added for this reproduction.
